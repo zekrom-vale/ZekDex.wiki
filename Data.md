@@ -57,7 +57,7 @@ This dataset is good if you want to know the evolution tree.
 ### familyLong
 Extended Pokémon family information.
 This dataset looses the evolution tree, but is good for finding what Pokémon is in each family.
-TODO fixing the `family.x` and `family.y`
+TODO fixing the `family.x` and `family.y` issue
 - `family.x` (`character`): The family of the Pokemon
 - `transition` (`character`): The transition stage of the Pokemon
 - `first` (`character`): The first form of the Pokemon
