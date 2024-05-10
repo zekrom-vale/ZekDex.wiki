@@ -1,4 +1,3 @@
-# regionalDex
 As of now the regionalDex columns are in the format of `<Game>_<Region>_<DexName>`, `NA` if that data is missing.
 - `ndex` (`integer`): National Pokedex number.
 - `name` (`character`): Name of the Pokemon.

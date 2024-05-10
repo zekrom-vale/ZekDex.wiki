@@ -1,4 +1,3 @@
-# nationalDex
 Pokemon National dex information
 - `ndex` (`integer`): National Pokedex number.
 - `name` (`character`): Name of the Pokemon.

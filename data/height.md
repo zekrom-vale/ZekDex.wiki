@@ -1,4 +1,3 @@
-# height
 This dataset contains information about the height of different Pokémon forms.
 The height is represented in different units such as feet (ft), meters (m), and inches (inch).
 It also includes the ranking of each Pokémon form from smallest to biggest,

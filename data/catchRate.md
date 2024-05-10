@@ -1,4 +1,3 @@
-# catchRate
 This dataset provides the catch rate for each Pokémon. The catch rate is a
 statistic that determines how easy it is to catch a Pokémon. The higher the
 catch rate, the easier it is to catch the Pokémon. In the context of Pokémon Legends: Arceus,

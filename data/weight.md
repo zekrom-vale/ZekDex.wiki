@@ -1,4 +1,3 @@
-# weight
 This dataset contains information about the weight of various Pokemon in both pounds (lbs) and kilograms (kg).
 It also includes details about the lightest and heaviest Pokemon, their regional forms, and whether they have a Mega or Primal form.
 - `name` (`character`): Name of the Pokemon

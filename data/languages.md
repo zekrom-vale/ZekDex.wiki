@@ -1,4 +1,3 @@
-# languages
 As of now the language columns are in the format of `<Language>_<language subset>` if there is no subset it's `<Language>_<language>`.
 - `ndex` (`integer`): National Pokedex number.
 - `name` (`character`): Name of the Pokemon.

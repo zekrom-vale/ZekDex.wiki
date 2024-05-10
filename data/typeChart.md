@@ -1,4 +1,3 @@
-# typeChart
 This dataset provides detailed effectiveness values for attacks between different Pokémon types.
 It lists the effectiveness of an attacking type against a defending type, with numerical values indicating the level of effectiveness:
 - **0** denotes immunity (no effect)

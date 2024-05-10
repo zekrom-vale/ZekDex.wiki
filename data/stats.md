@@ -1,4 +1,3 @@
-# stats
 Base stats of Pokémon including various forms / sizes of Pokémon.
 - `ndex` (`integer`): National Pokédex number
 - `name` (`character`): Pokémon name

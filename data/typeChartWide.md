@@ -1,4 +1,3 @@
-# typeChartWide
 This dataset outlines the effectiveness of various attacking Pokémon types against defending types.
 Each cell in the dataset represents the effectiveness multiplier when a Pokémon type attacks another.
 The effectiveness is represented by numerical values:

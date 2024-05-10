@@ -1,4 +1,3 @@
-# physicalAttr
 This dataset contains information about the physical attributes of Pokémon, including their type, generation, weight, height, and other characteristics.
 - `ndex` (`integer`): National Pokédex number
 - `name` (`character`): Name of the Pokémon
