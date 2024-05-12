@@ -24,7 +24,7 @@ The dataset includes Pokémon from all generations and covers various forms and 
   - [List of Pokémon by evolution family. In Bulbapedia.](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_evolution_family)
 
 ## Reffers to
-[Methods of evolution. In Bulbapedia.](https://bulbapedia.bulbagarden.net/wiki/Methods_of_evolution)
+  - [Methods of evolution. In Bulbapedia.](https://bulbapedia.bulbagarden.net/wiki/Methods_of_evolution)
 
 ## Examples
 ```

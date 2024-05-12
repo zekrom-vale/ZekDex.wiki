@@ -25,7 +25,7 @@ Hoenn, Sinnoh, Unova, Kalos, Alola, Galar, Hisui, and Paldea.
   - [List of Pokémon by National Pokédex number. In Bulbapedia.](https://bulbapedia.bulbagarden.net/wiki/List_of_Pokémon_by_National_Pokédex_number)
 
 ## Reffers to
-[National Pokédex. In Bulbapedia.](https://bulbapedia.bulbagarden.net/wiki/National_Pokédex)
+  - [National Pokédex. In Bulbapedia.](https://bulbapedia.bulbagarden.net/wiki/National_Pokédex)
 
 ## Examples
 ```
