@@ -2,8 +2,6 @@
 
 This dataset provides a comprehensive overview of the physical attributes of Pokémon, including their type,
 generation, weight, height, and other characteristics.
-
-
 It includes information about each Pokémon's National Pokédex number, name, regional variant,
 primary and secondary types, generation, legendary status, mythical status, ultra beast status,
 family, size, form, weight in pounds and kilograms, lightest and heaviest weight rankings in the Pokédex,
@@ -37,7 +35,6 @@ weights and heights, identifying trends and patterns, or informing game strategi
   - inch: (`integer`) The height of the Pokémon in inches.
   - smallest: (`integer`) The ranking of the Pokémon from smallest to biggest.
   - bigest: (`integer`) The ranking of the Pokémon from biggest to smallest.
-  - expType: (`factor`) The exp classification of the pokemon used to determine level up.
 
 ## Sourced from
   - [Bulbapedia Weight](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_weight)
